@@ -1,5 +1,6 @@
 # HTTP `QUERY` method demo
 
+![QUERY demo image](./query-method-demo/query-method-demo.svg)
 
 This repo shows `QUERY` support in two Python web frameworks:
 
@@ -59,4 +60,3 @@ curl -X QUERY http://127.0.0.1:8000/query/ -H "content-type: application/json" -
 ## License
 
 Add your preferred license before publishing.
-
